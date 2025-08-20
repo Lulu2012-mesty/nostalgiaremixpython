@@ -1,0 +1,6 @@
+moviepy>=1.0.3
+opencv-python>=4.9.0.80
+numpy>=1.23
+PyQt5>=5.15
+scipy>=1.10
+pydub>=0.25.1
